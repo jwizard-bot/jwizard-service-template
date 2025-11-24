@@ -4,7 +4,8 @@
 | [[Docker installation](./docker/README.md)]
 
 JWizard is an open-source Discord music bot handling audio content from various multimedia sources
-with innovative web player. This repository contains a template for JWizard backend services.
+with innovative web player. This repository contains a template for JWizard backend services with
+built-in scaffolding and project bootstrapping automation.
 
 ## Table of content
 

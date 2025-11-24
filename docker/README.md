@@ -1,6 +1,7 @@
 # __JW_PROJECT_FANCY_NAME__
 
-This is service template repository. Used across JWizard infrastructure.
+This repository contains a template for JWizard backend services with built-in scaffolding and
+project bootstrapping automation. Used across JWizard organization.
 
 [Webpage](https://jwizard.pl)
 | [GitHub repository](https://github.com/jwizard-bot/jwizard-service-template)
