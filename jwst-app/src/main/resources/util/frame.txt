@@ -1,0 +1,3 @@
+Source code repository: https://github.com/jwizard-bot/__JW_PROJECT_NAME__
+Originally developed by: Miłosz Gilga (https://miloszgilga.pl)
+Application license you will find in the LICENSE file

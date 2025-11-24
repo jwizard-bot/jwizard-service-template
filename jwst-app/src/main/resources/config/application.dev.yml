@@ -1,0 +1,2 @@
+server:
+  self-url: http://localhost:${vault:V_SERVER_PORT}

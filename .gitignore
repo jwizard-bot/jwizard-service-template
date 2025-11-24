@@ -1,0 +1,10 @@
+.temp/
+.idea/
+.gradle
+build/
+.log/
+.kotlin/
+out/
+.bin/
+
+.env
